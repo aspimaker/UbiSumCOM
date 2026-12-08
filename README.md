@@ -1,6 +1,6 @@
 # UbiSumCOM
 
-Puente **UART ↔ UDP** para **ESP8266 (ESP-01S)**. Comunicacion serie UART a través de WiFi. El módulo crea un punto de acceso permitiendo la comunicación inalámbrica entre un microcontrolador y un PC.
+Puente **UART ↔ UDP** con **ESP8266 (ESP-01S)**. Comunicacion serie UART a través de WiFi. El módulo crea un punto de acceso permitiendo la comunicación inalámbrica entre un microcontrolador y un PC.
 
 ```
  Microcontrolador            ESP-01S                    PC
